@@ -2,7 +2,7 @@
 
 Interface royale des menus du serveur **Citizen** (Minecraft 1.21.1, NeoForge 21.1.215).
 
-Au lancement du jeu, ce mod installe et met à jour la configuration FancyMenu du royaume dans `config/fancymenu` : menu principal, menus Minecraft, écrans de connexion et de chargement, boutique, crédits.
+Au lancement du jeu, ce mod installe et met à jour la configuration FancyMenu du royaume dans `config/fancymenu` : menu principal, menus Minecraft, écrans de connexion et de chargement, crédits.
 
 ## Installation
 

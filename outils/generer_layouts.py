@@ -12,7 +12,6 @@ ASSETS = "/config/fancymenu/assets/citizen/"
 SERVEUR = "mc312.boxtoplay.com:26861"
 SITE = "https://citizenrp.fr"
 DISCORD = "https://discord.gg/mZsrzUsygU"
-CONDITIONS_BOUTIQUE = "https://citizenrp.fr/boutique-conditions/"
 
 OR_CLAIR = "#F2D27A"
 BLANC = "#EEE6D3"
@@ -365,7 +364,7 @@ def ecran_titre():
     secondaires = [
         ("btn_multijoueur", "multijoueur", [("opengui", "join_multiplayer_screen")], "Ouvrir la liste des serveurs"),
         ("btn_options", "options", [("opengui", "options_screen")], "Réglages du jeu"),
-        ("btn_boutique", "boutique", [("opengui", "citizen_boutique")], "Découvrir la boutique du royaume"),
+        ("btn_site", "site", [("openlink", SITE)], "Ouvrir le site du royaume : citizenrp.fr"),
         ("btn_credits", "credits", [("opengui", "citizen_credits")], "Ceux qui font vivre le royaume"),
         ("btn_quitter", "quitter", [("quitgame", "")], "Fermer le jeu"),
     ]
@@ -387,7 +386,6 @@ def ecran_titre():
         x += 28
 
     # liens en haut à droite
-    icone_complete(L, "ico_site", "site", -54, 10, [("openlink", SITE)], "Site du royaume : citizenrp.fr", ancre="top-right", apparition=(1.2, 1.6))
     icone_complete(L, "ico_discord", "discord", -30, 10, [("openlink", DISCORD)], "Rejoindre le Discord de Citizen", ancre="top-right", apparition=(1.2, 1.6))
 
     # plaque de statut du serveur
@@ -492,7 +490,7 @@ def multijoueur():
     return L
 
 
-# ======================================================================= écrans personnalisés (crédits, boutique)
+# ======================================================================= écrans personnalisés (crédits)
 
 def ecran_cadre(fichier, ident, titre_tex, texte, boutons, extra=None):
     L = Layout(fichier, ident, echelle_auto=(640, 360))
@@ -524,12 +522,7 @@ Serveur RP médiéval-fantastique · Saison 2
 **Typographie** — Cinzel par Natanael Gama (SIL OFL)
 ^^^"""
 
-TEXTE_BOUTIQUE = """^^^
-La boutique du royaume s'ouvre **en jeu**, avec la touche **F6**.
 
-Rejoignez le royaume pour découvrir les offres du moment.
-Les conditions de vente sont consultables sur citizenrp.fr.
-^^^"""
 
 
 def credits():
@@ -540,20 +533,8 @@ def credits():
     ], extra=blason)
 
 
-def boutique():
-    def rejoindre(L):
-        L.elements.append(Image_("rejoindre_pouls", "animations/halo_rejoindre_pulsant.png", -110, -20, 220, 60, ancre="mid-centered", apparition=(0.3, 2.0)))
-        bouton_complet(L, "btn_rejoindre_boutique", -98, -8, 196, 36, "rejoindre_royaume", [("joinserver", SERVEUR)],
-                       "Se connecter au royaume pour ouvrir la boutique (touche F6)", "effets/halo_rejoindre.png",
-                       ancre="mid-centered", apparition=(0.3, 2.0))
-    return ecran_cadre("citizen_08_boutique.txt", "citizen_boutique", "textures/titre_boutique.png", TEXTE_BOUTIQUE, [
-        ("btn_retour_boutique", "retour", [("back_to_last_screen", "")], "Revenir au menu"),
-        ("btn_conditions", "conditions", [("openlink", CONDITIONS_BOUTIQUE)], "Conditions de la boutique sur citizenrp.fr"),
-    ], extra=rejoindre)
-
-
 def tous():
-    couches = [ecran_titre(), interfaces_universel(), pause(), multijoueur(), credits(), boutique()]
+    couches = [ecran_titre(), interfaces_universel(), pause(), multijoueur(), credits()]
     couches += fenetres_dialogue()
     couches += ecrans_chargement()
     return couches
@@ -563,7 +544,7 @@ def tous():
 
 def ecrire_guis():
     lignes = ["type = custom_gui_screens", "", "overridden_screens {", "}", ""]
-    for ident, titre in (("citizen_credits", "Crédits du royaume"), ("citizen_boutique", "Boutique du royaume")):
+    for ident, titre in (("citizen_credits", "Crédits du royaume"),):
         lignes += [
             "custom_gui {",
             f"  identifier = {ident}",
@@ -612,7 +593,7 @@ def ecrire_ecrans_actives():
     for L in tous():
         cibles = L.universel if L.universel else [L.identifiant]
         for e in cibles:
-            if e in ("citizen_credits", "citizen_boutique"):
+            if e == "citizen_credits":
                 continue
             c = e if "." in e else CLASSES[e]
             if c not in ecrans:

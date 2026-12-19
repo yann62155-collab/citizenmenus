@@ -696,11 +696,10 @@ def titre_grave(texte, taille_gui, couleur=OR_CLAIR):
 BOUTONS = {
     "multijoueur": ("Multijoueur", "silhouettes"),
     "options": ("Options", "engrenage"),
-    "boutique": ("Boutique", "panier"),
+    "site": ("Site", "langue"),
     "credits": ("Crédits", "livre"),
     "quitter": ("Quitter", "porte"),
     "retour": ("Retour", "retour"),
-    "conditions": ("Conditions", "parchemin"),
     "rejoindre_court": ("Rejoindre Citizen", "couronne"),
 }
 
@@ -710,7 +709,7 @@ def main():
         enregistrer_png(bouton(196, 36, "Rejoindre le royaume", etat, principal=True, icone_nom="couronne"), dossier("boutons", f"rejoindre_royaume_{etat}.png"))
         for cle, (texte, ic) in BOUTONS.items():
             enregistrer_png(bouton(176, 22, texte, etat, icone_nom=ic), dossier("boutons", f"{cle}_{etat}.png"))
-    for nom in ("solo", "mods", "langue", "accessibilite", "site", "discord"):
+    for nom in ("solo", "mods", "langue", "accessibilite", "discord"):
         for etat in ("normal", "survol"):
             enregistrer_png(icone(nom, 20, etat), dossier("icones", f"{nom}_{etat}.png"))
     enregistrer_png(halo(176, 22, OR_CLAIR, force=0.55), dossier("effets", "halo_bouton.png"))
@@ -723,7 +722,6 @@ def main():
     enregistrer_png(cadre_royal(400, 240, 0.94, titre_barre=True), dossier("panneaux", "cadre_royal.png"))
     enregistrer_png(cadre_royal(340, 150, 0.94), dossier("panneaux", "cadre_dialogue.png"))
     enregistrer_png(titre_grave("Crédits du royaume", 14), dossier("textures", "titre_credits.png"))
-    enregistrer_png(titre_grave("Boutique du royaume", 14), dossier("textures", "titre_boutique.png"))
     enregistrer_png(titre_grave("Les portes du royaume s'ouvrent", 10), dossier("textures", "titre_chargement.png"))
     enregistrer_png(cadre_royal(320, 44, 0.9), dossier("panneaux", "cadre_astuce.png"))
     enregistrer_png(titre_grave("Astuce du royaume", 8), dossier("textures", "titre_astuce.png"))

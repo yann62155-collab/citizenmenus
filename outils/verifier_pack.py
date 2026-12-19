@@ -371,10 +371,9 @@ def main():
     cz = os.path.join(CONFIG, "customization")
     apercu(os.path.join(cz, "citizen_01_menu_principal.txt"), os.path.join(ap, "menu_principal.jpg"))
     apercu(os.path.join(cz, "citizen_01_menu_principal.txt"), os.path.join(ap, "menu_principal_survol.jpg"),
-           survol=("btn_options", "ico_langue", "ico_discord"), clic=("btn_rejoindre",))
+           survol=("btn_site", "ico_langue", "ico_discord"), clic=("btn_rejoindre",))
     apercu(os.path.join(cz, "citizen_07_credits.txt"), os.path.join(ap, "credits.jpg"))
     apercu(os.path.join(cz, "citizen_04_chargement_connect_screen.txt"), os.path.join(ap, "chargement.jpg"), gui=(480, 270))
-    apercu(os.path.join(cz, "citizen_08_boutique.txt"), os.path.join(ap, "boutique.jpg"), survol=("btn_conditions",))
     return 1 if erreurs else 0
 
 

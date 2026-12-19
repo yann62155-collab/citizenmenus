@@ -656,7 +656,7 @@ element {
 
 element {
   element_type = image
-  instance_identifier = btn_boutique_halo
+  instance_identifier = btn_site_halo
   appearance_delay = no_delay
   appearance_delay_seconds = 1.0
   disappearance_delay = no_delay
@@ -676,9 +676,9 @@ element {
   stay_on_screen = false
   enable_parallax = false
   load_once_per_session = false
-  element_loading_requirement_container_identifier = rc_btn_boutique_halo
-  [loading_requirement_container_meta:rc_btn_boutique_halo] = [groups:][instances:req_btn_boutique_halo_0;]
-  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_boutique_halo_0] = btn_boutique
+  element_loading_requirement_container_identifier = rc_btn_site_halo
+  [loading_requirement_container_meta:rc_btn_site_halo] = [groups:][instances:req_btn_site_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_site_halo_0] = btn_site
   source = [source:local]/config/fancymenu/assets/citizen/effets/halo_bouton.png
   repeat_texture = false
   nine_slice_texture = false
@@ -688,7 +688,7 @@ element {
 
 element {
   element_type = custom_button
-  instance_identifier = btn_boutique
+  instance_identifier = btn_site
   appearance_delay = first_time
   appearance_delay_seconds = 0.81
   disappearance_delay = no_delay
@@ -708,33 +708,33 @@ element {
   stay_on_screen = false
   enable_parallax = false
   load_once_per_session = false
-  element_loading_requirement_container_identifier = rc_btn_boutique
-  [loading_requirement_container_meta:rc_btn_boutique] = [groups:][instances:]
-  button_element_executable_block_identifier = bloc_btn_boutique
-  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/boutons/boutique_normal.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/boutons/boutique_survol.png
-  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/boutons/boutique_normal.png
+  element_loading_requirement_container_identifier = rc_btn_site
+  [loading_requirement_container_meta:rc_btn_site] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_btn_site
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/boutons/site_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/boutons/site_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/boutons/site_normal.png
   underline_label_on_hover = false
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
   navigatable = true
-  description = Découvrir la boutique du royaume
+  description = Ouvrir le site du royaume : citizenrp.fr
   label_shadow = true
   is_template = false
   label = 
   clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
   hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
   hover_sound_volume = 0.6
-  [executable_action_instance:action_btn_boutique_0][action_type:opengui] = citizen_boutique
-  [executable_block:bloc_btn_boutique][type:generic] = [executables:action_btn_boutique_0;]
-  widget_active_state_requirement_container_identifier = actif_btn_boutique
-  [loading_requirement_container_meta:actif_btn_boutique] = [groups:][instances:]
+  [executable_action_instance:action_btn_site_0][action_type:openlink] = https://citizenrp.fr
+  [executable_block:bloc_btn_site][type:generic] = [executables:action_btn_site_0;]
+  widget_active_state_requirement_container_identifier = actif_btn_site
+  [loading_requirement_container_meta:actif_btn_site] = [groups:][instances:]
 }
 
 element {
   element_type = image
-  instance_identifier = btn_boutique_clic
+  instance_identifier = btn_site_clic
   appearance_delay = no_delay
   appearance_delay_seconds = 1.0
   disappearance_delay = no_delay
@@ -754,11 +754,11 @@ element {
   stay_on_screen = false
   enable_parallax = false
   load_once_per_session = false
-  element_loading_requirement_container_identifier = rc_btn_boutique_clic
-  [loading_requirement_container_meta:rc_btn_boutique_clic] = [groups:][instances:req_btn_boutique_clic_0;req_btn_boutique_clic_1;]
-  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_boutique_clic_0] = btn_boutique
-  [loading_requirement:mouse_click][requirement_mode:if][req_id:req_btn_boutique_clic_1] = left
-  source = [source:local]/config/fancymenu/assets/citizen/boutons/boutique_clic.png
+  element_loading_requirement_container_identifier = rc_btn_site_clic
+  [loading_requirement_container_meta:rc_btn_site_clic] = [groups:][instances:req_btn_site_clic_0;req_btn_site_clic_1;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_site_clic_0] = btn_site
+  [loading_requirement:mouse_click][requirement_mode:if][req_id:req_btn_site_clic_1] = left
+  source = [source:local]/config/fancymenu/assets/citizen/boutons/site_clic.png
   repeat_texture = false
   nine_slice_texture = false
   restart_animated_on_menu_load = false
@@ -767,7 +767,7 @@ element {
 
 element {
   element_type = image
-  instance_identifier = btn_boutique_etincelle
+  instance_identifier = btn_site_etincelle
   appearance_delay = no_delay
   appearance_delay_seconds = 1.0
   disappearance_delay = no_delay
@@ -787,9 +787,9 @@ element {
   stay_on_screen = false
   enable_parallax = false
   load_once_per_session = false
-  element_loading_requirement_container_identifier = rc_btn_boutique_etincelle
-  [loading_requirement_container_meta:rc_btn_boutique_etincelle] = [groups:][instances:req_btn_boutique_etincelle_0;]
-  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_boutique_etincelle_0] = btn_boutique
+  element_loading_requirement_container_identifier = rc_btn_site_etincelle
+  [loading_requirement_container_meta:rc_btn_site_etincelle] = [groups:][instances:req_btn_site_etincelle_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_site_etincelle_0] = btn_site
   source = [source:local]/config/fancymenu/assets/citizen/animations/etincelle_survol.png
   repeat_texture = false
   nine_slice_texture = false
@@ -1393,84 +1393,6 @@ element {
   [executable_block:bloc_ico_accessibilite][type:generic] = [executables:action_ico_accessibilite_0;]
   widget_active_state_requirement_container_identifier = actif_ico_accessibilite
   [loading_requirement_container_meta:actif_ico_accessibilite] = [groups:][instances:]
-}
-
-element {
-  element_type = image
-  instance_identifier = ico_site_halo
-  appearance_delay = no_delay
-  appearance_delay_seconds = 1.0
-  disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_in_speed = 1.0
-  fade_out = no_fading
-  base_opacity = 1.0
-  auto_sizing = false
-  sticky_anchor = false
-  anchor_point = top-right
-  x = -62
-  y = 2
-  width = 36
-  height = 36
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = false
-  enable_parallax = false
-  load_once_per_session = false
-  element_loading_requirement_container_identifier = rc_ico_site_halo
-  [loading_requirement_container_meta:rc_ico_site_halo] = [groups:][instances:req_ico_site_halo_0;]
-  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_ico_site_halo_0] = ico_site
-  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_icone.png
-  repeat_texture = false
-  nine_slice_texture = false
-  restart_animated_on_menu_load = false
-  image_tint = #FFFFFF
-}
-
-element {
-  element_type = custom_button
-  instance_identifier = ico_site
-  appearance_delay = first_time
-  appearance_delay_seconds = 1.2
-  disappearance_delay = no_delay
-  fade_in_v2 = first_time
-  fade_in_speed = 1.6
-  fade_out = no_fading
-  base_opacity = 1.0
-  auto_sizing = false
-  sticky_anchor = false
-  anchor_point = top-right
-  x = -54
-  y = 10
-  width = 20
-  height = 20
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = false
-  enable_parallax = false
-  load_once_per_session = false
-  element_loading_requirement_container_identifier = rc_ico_site
-  [loading_requirement_container_meta:rc_ico_site] = [groups:][instances:]
-  button_element_executable_block_identifier = bloc_ico_site
-  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/icones/site_normal.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/icones/site_survol.png
-  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/icones/site_normal.png
-  underline_label_on_hover = false
-  transparent_background = false
-  restartbackgroundanimations = true
-  nine_slice_custom_background = false
-  navigatable = true
-  description = Site du royaume : citizenrp.fr
-  label_shadow = true
-  is_template = false
-  label = 
-  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
-  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
-  hover_sound_volume = 0.6
-  [executable_action_instance:action_ico_site_0][action_type:openlink] = https://citizenrp.fr
-  [executable_block:bloc_ico_site][type:generic] = [executables:action_ico_site_0;]
-  widget_active_state_requirement_container_identifier = actif_ico_site
-  [loading_requirement_container_meta:actif_ico_site] = [groups:][instances:]
 }
 
 element {
