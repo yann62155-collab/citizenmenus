@@ -1,0 +1,36 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "citizenmenus"
+version = "1.0.0"
+displayName = "Citizen Menus"
+authors = "Ishawakiii"
+description = '''
+Interface royale des menus du serveur Citizen.
+Installe et met à jour la configuration FancyMenu (config/fancymenu) au lancement du jeu.
+Nécessite FancyMenu, Konkrete et Melody (à télécharger sur Modrinth).
+'''
+
+[[dependencies.citizenmenus]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.215,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.citizenmenus]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+# Les fichiers doivent être en place avant que FancyMenu lise sa configuration.
+[[dependencies.citizenmenus]]
+modId = "fancymenu"
+type = "optional"
+versionRange = "[3.11.2,)"
+ordering = "BEFORE"
+side = "CLIENT"

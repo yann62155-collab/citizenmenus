@@ -1,0 +1,26 @@
+type = custom_gui_screens
+
+overridden_screens {
+}
+
+custom_gui {
+  identifier = citizen_credits
+  title = Crédits du royaume
+  allow_esc = true
+  transparent_world_background = false
+  transparent_world_background_overlay = false
+  pause_game = true
+  popup_mode = false
+  popup_mode_background_overlay = false
+}
+
+custom_gui {
+  identifier = citizen_boutique
+  title = Boutique du royaume
+  allow_esc = true
+  transparent_world_background = false
+  transparent_world_background_overlay = false
+  pause_game = true
+  popup_mode = false
+  popup_mode_background_overlay = false
+}

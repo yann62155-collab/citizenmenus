@@ -1,0 +1,10 @@
+Ouvrez le menu du royaume avec /citizen : toutes les commandes y sont réunies.
+Rejoignez une guilde pour explorer les donjons de guilde et partager vos trésors.
+Les hiboux postaux portent vos lettres et vos colis à n'importe quel citoyen.
+La boutique du royaume s'ouvre en jeu avec la touche F6.
+Un blessé se soigne auprès des médecins de l'hôpital du royaume.
+Les forgerons sont les seuls à pouvoir entretenir les armes légendaires.
+Pensez à boire et à varier vos repas : la faim et la soif ne pardonnent pas.
+Les horaires d'ouverture du royaume sont affichés dans la liste des serveurs.
+Le site citizenrp.fr présente le lore, les factions et les métiers du royaume.
+Dragonniers et chasseurs de dragon : choisissez votre camp avec soin.

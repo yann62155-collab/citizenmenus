@@ -1,0 +1,276 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = receiving_level_screen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1766150000000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 1
+  [loading_requirement_container_meta:rc_layout_citizen_04_chargement_receiving_level_screen] = [groups:][instances:]
+}
+
+menu_background {
+  instance_identifier = fond_0
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/royaume_chargement.jpg
+  slide = false
+  repeat_texture = false
+  parallax = true
+  parallax_intensity_x = 0.025
+  parallax_intensity_y = 0.015
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+}
+
+menu_background {
+  instance_identifier = fond_1
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/vignette_royale.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+  parallax_intensity_x = 0.02
+  parallax_intensity_y = 0.012
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+}
+
+decoration_overlay {
+  overlay_type = fireflies
+  instance_identifier = lucioles_citizen_04_chargement_receiving_level_screen
+  show_decoration_overlay = true
+  decoration_overlay_layers = only_background
+  look = simple
+  firefly_unlit_bodies = false
+  firefly_group_density = 0.5
+  firefly_group_amount = 0.6
+  firefly_group_size = 0.7
+  firefly_scale = 0.8
+  firefly_follow_mouse = false
+  firefly_landing = false
+  firefly_color_hex = #8FD3FF
+}
+
+screen_audio_settings {
+  open_audio_volume = 0.5
+  open_audio_sound_channel = master
+  close_audio_volume = 1.0
+  close_audio_sound_channel = master
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+scroll_list_customization {
+  preserve_scroll_list_header_footer_aspect_ratio = false
+  render_scroll_list_header_shadow = false
+  render_scroll_list_footer_shadow = false
+  show_scroll_list_header_footer_preview_in_editor = false
+  repeat_scroll_list_header_texture = true
+  repeat_scroll_list_footer_texture = true
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+layout_action_executable_blocks {
+}
+
+element {
+  element_type = image
+  instance_identifier = lueur_logo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-centered
+  x = -96
+  y = -2
+  width = 192
+  height = 80
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_lueur_logo
+  [loading_requirement_container_meta:rc_lueur_logo] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/animations/lueur_logo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = logo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-centered
+  x = -80
+  y = 4
+  width = 160
+  height = 66
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_logo
+  [loading_requirement_container_meta:rc_logo] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/logos/citizen_logo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = titre_chargement
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-centered
+  x = -88
+  y = 70
+  width = 176
+  height = 11
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_titre_chargement
+  [loading_requirement_container_meta:rc_titre_chargement] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/textures/titre_chargement.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = cadre_astuce
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-centered
+  x = -160
+  y = -48
+  width = 320
+  height = 44
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_cadre_astuce
+  [loading_requirement_container_meta:rc_cadre_astuce] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/panneaux/cadre_astuce.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = titre_astuce
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-centered
+  x = -50
+  y = -44
+  width = 100
+  height = 10
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_titre_astuce
+  [loading_requirement_container_meta:rc_titre_astuce] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/textures/titre_astuce.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = texte_astuce
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-centered
+  x = -150
+  y = -33
+  width = 300
+  height = 24
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_texte_astuce
+  [loading_requirement_container_meta:rc_texte_astuce] = [groups:][instances:]
+  source = ^^^%n%{"placeholder":"randomtext","values":{"source":"/config/fancymenu/assets/citizen/textes/astuces_royaume.txt","interval":"8"}}%n%^^^
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  markdown_look = classic
+  scale = 0.75
+  parse_markdown = true
+  markdown_style_text_color = #EEE6D3
+  markdown_style_bold_text_color = #F2D27A
+  markdown_style_text_shadow = true
+}

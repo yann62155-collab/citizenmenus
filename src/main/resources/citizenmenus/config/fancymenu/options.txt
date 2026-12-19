@@ -1,0 +1,45 @@
+##[general]
+B:play_vanilla_menu_music = 'true';
+
+##[customization]
+B:advanced_customization_mode = 'false';
+B:show_customization_overlay = 'false';
+B:modpack_mode = 'true';
+
+##[window]
+B:show_custom_window_icon = 'true';
+S:custom_window_icon_16 = '/config/fancymenu/assets/citizen/icones/fenetre_16.png';
+S:custom_window_icon_32 = '/config/fancymenu/assets/citizen/icones/fenetre_32.png';
+S:custom_window_icon_macos = '/config/fancymenu/assets/citizen/icones/fenetre_macos.icns';
+S:custom_window_title = 'Citizen - Royaume RP';
+
+##[global_customizations]
+S:global_button_background_normal = '[source:local]/config/fancymenu/assets/citizen/textures/bouton_vanilla_normal.png';
+S:global_button_background_hover = '[source:local]/config/fancymenu/assets/citizen/textures/bouton_vanilla_survol.png';
+S:global_button_background_inactive = '[source:local]/config/fancymenu/assets/citizen/textures/bouton_vanilla_inactif.png';
+B:global_button_background_transparent = 'false';
+B:global_button_background_nine_slice = 'true';
+I:global_button_background_nine_slice_border_top = '4';
+I:global_button_background_nine_slice_border_right = '4';
+I:global_button_background_nine_slice_border_bottom = '4';
+I:global_button_background_nine_slice_border_left = '4';
+S:global_button_label_base_color = '#EEE6D3';
+S:global_button_label_hover_color = '#F2D27A';
+B:global_button_label_shadow = 'true';
+S:global_slider_background = '[source:local]/config/fancymenu/assets/citizen/textures/curseur_fond.png';
+B:global_slider_background_nine_slice = 'true';
+I:global_slider_background_nine_slice_border_top = '3';
+I:global_slider_background_nine_slice_border_right = '3';
+I:global_slider_background_nine_slice_border_bottom = '3';
+I:global_slider_background_nine_slice_border_left = '3';
+S:global_slider_label_base_color = '#EEE6D3';
+S:global_slider_label_hover_color = '#F2D27A';
+S:global_slider_handle_normal = '[source:local]/config/fancymenu/assets/citizen/textures/curseur_poignee_normal.png';
+S:global_slider_handle_hover = '[source:local]/config/fancymenu/assets/citizen/textures/curseur_poignee_survol.png';
+S:global_slider_handle_inactive = '[source:local]/config/fancymenu/assets/citizen/textures/curseur_poignee_inactif.png';
+B:global_slider_handle_nine_slice = 'false';
+S:global_button_click_sound = '[source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg';
+F:global_button_click_sound_volume = '0.8';
+
+##[tutorial]
+B:show_welcome_screen = 'false';

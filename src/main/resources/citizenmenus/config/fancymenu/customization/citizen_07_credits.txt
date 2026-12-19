@@ -1,0 +1,368 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = citizen_credits
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1766150000000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:rc_layout_citizen_07_credits] = [groups:][instances:]
+}
+
+customization {
+  action = setscale
+  scale = 1.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 640
+  baseheight = 360
+}
+
+menu_background {
+  instance_identifier = fond_0
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/royaume_interfaces.jpg
+  slide = false
+  repeat_texture = false
+  parallax = true
+  parallax_intensity_x = 0.012
+  parallax_intensity_y = 0.0072
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+}
+
+menu_background {
+  instance_identifier = fond_1
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/vignette_royale.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+  parallax_intensity_x = 0.02
+  parallax_intensity_y = 0.012
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+}
+
+decoration_overlay {
+  overlay_type = fireflies
+  instance_identifier = lucioles_citizen_07_credits
+  show_decoration_overlay = true
+  decoration_overlay_layers = only_background
+  look = simple
+  firefly_unlit_bodies = false
+  firefly_group_density = 0.4
+  firefly_group_amount = 0.6
+  firefly_group_size = 0.7
+  firefly_scale = 0.8
+  firefly_follow_mouse = false
+  firefly_landing = false
+  firefly_color_hex = #8FD3FF
+}
+
+screen_audio_settings {
+  open_audio_volume = 0.5
+  open_audio_sound_channel = master
+  close_audio_volume = 1.0
+  close_audio_sound_channel = master
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+scroll_list_customization {
+  preserve_scroll_list_header_footer_aspect_ratio = false
+  render_scroll_list_header_shadow = false
+  render_scroll_list_footer_shadow = false
+  show_scroll_list_header_footer_preview_in_editor = false
+  repeat_scroll_list_header_texture = true
+  repeat_scroll_list_footer_texture = true
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+layout_action_executable_blocks {
+}
+
+element {
+  element_type = image
+  instance_identifier = cadre
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.0
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 2.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -200
+  y = -130
+  width = 400
+  height = 240
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_cadre
+  [loading_requirement_container_meta:rc_cadre] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/panneaux/cadre_royal.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = titre
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.1
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 2.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -120
+  y = -122
+  width = 240
+  height = 16
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_titre
+  [loading_requirement_container_meta:rc_titre] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/textures/titre_credits.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = texte
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.2
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 2.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -176
+  y = -92
+  width = 352
+  height = 110
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_texte
+  [loading_requirement_container_meta:rc_texte] = [groups:][instances:]
+  source = ^^^%n%Serveur RP médiéval-fantastique · Saison 2%n%%n%**Fondateur et administration** — Ishawakiii%n%**Mods Citizen** — L'équipe Citizen%n%**Communauté** — Merci à tous les aventuriers du royaume%n%**Mods du pack** — Merci à leurs créateurs (voir Mods)%n%**Interface** — FancyMenu par Keksuccino%n%**Typographie** — Cinzel par Natanael Gama (SIL OFL)%n%^^^
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  markdown_look = classic
+  scale = 0.9
+  parse_markdown = true
+  markdown_style_text_color = #EEE6D3
+  markdown_style_bold_text_color = #F2D27A
+  markdown_style_text_shadow = true
+}
+
+element {
+  element_type = image
+  instance_identifier = blason
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.3
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 2.0
+  fade_out = no_fading
+  base_opacity = 0.85
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -28
+  y = 2
+  width = 56
+  height = 56
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_blason
+  [loading_requirement_container_meta:rc_blason] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/logos/blason_citizen.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_retour_credits_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -100
+  y = 62
+  width = 200
+  height = 46
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_retour_credits_halo
+  [loading_requirement_container_meta:rc_btn_retour_credits_halo] = [groups:][instances:req_btn_retour_credits_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_retour_credits_halo_0] = btn_retour_credits
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_bouton.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = btn_retour_credits
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.3
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 2.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -88
+  y = 74
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_retour_credits
+  [loading_requirement_container_meta:rc_btn_retour_credits] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_btn_retour_credits
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/boutons/retour_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/boutons/retour_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/boutons/retour_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Revenir au menu
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_btn_retour_credits_0][action_type:back_to_last_screen] = 
+  [executable_block:bloc_btn_retour_credits][type:generic] = [executables:action_btn_retour_credits_0;]
+  widget_active_state_requirement_container_identifier = actif_btn_retour_credits
+  [loading_requirement_container_meta:actif_btn_retour_credits] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_retour_credits_clic
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -88
+  y = 74
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_retour_credits_clic
+  [loading_requirement_container_meta:rc_btn_retour_credits_clic] = [groups:][instances:req_btn_retour_credits_clic_0;req_btn_retour_credits_clic_1;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_retour_credits_clic_0] = btn_retour_credits
+  [loading_requirement:mouse_click][requirement_mode:if][req_id:req_btn_retour_credits_clic_1] = left
+  source = [source:local]/config/fancymenu/assets/citizen/boutons/retour_clic.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_retour_credits_etincelle
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = 69
+  y = 79
+  width = 12
+  height = 12
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_retour_credits_etincelle
+  [loading_requirement_container_meta:rc_btn_retour_credits_etincelle] = [groups:][instances:req_btn_retour_credits_etincelle_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_retour_credits_etincelle_0] = btn_retour_credits
+  source = [source:local]/config/fancymenu/assets/citizen/animations/etincelle_survol.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}

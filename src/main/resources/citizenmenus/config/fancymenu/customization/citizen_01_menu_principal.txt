@@ -1,0 +1,1861 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = title_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1766150000000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:rc_layout_citizen_01_menu_principal] = [groups:][instances:]
+}
+
+customization {
+  action = setscale
+  scale = 1.0
+}
+
+customization {
+  action = autoscale
+  basewidth = 640
+  baseheight = 360
+}
+
+menu_background {
+  instance_identifier = fond_0
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/royaume_citizen.jpg
+  slide = false
+  repeat_texture = false
+  parallax = true
+  parallax_intensity_x = 0.025
+  parallax_intensity_y = 0.015
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+}
+
+menu_background {
+  instance_identifier = fond_1
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/citizen/fonds/vignette_royale.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+  parallax_intensity_x = 0.02
+  parallax_intensity_y = 0.012
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+}
+
+decoration_overlay {
+  overlay_type = fireflies
+  instance_identifier = lucioles_citizen_01_menu_principal
+  show_decoration_overlay = true
+  decoration_overlay_layers = only_background
+  look = simple
+  firefly_unlit_bodies = false
+  firefly_group_density = 0.55
+  firefly_group_amount = 0.6
+  firefly_group_size = 0.7
+  firefly_scale = 0.8
+  firefly_follow_mouse = false
+  firefly_landing = false
+  firefly_color_hex = #8FD3FF
+}
+
+decoration_overlay {
+  overlay_type = shooting_stars
+  instance_identifier = etoiles_citizen_01_menu_principal
+  show_decoration_overlay = true
+  decoration_overlay_layers = only_background
+}
+
+screen_audio_settings {
+  open_audio_volume = 0.5
+  open_audio_sound_channel = master
+  close_audio_volume = 1.0
+  close_audio_sound_channel = master
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+scroll_list_customization {
+  preserve_scroll_list_header_footer_aspect_ratio = false
+  render_scroll_list_header_shadow = false
+  render_scroll_list_footer_shadow = false
+  show_scroll_list_header_footer_preview_in_editor = false
+  repeat_scroll_list_header_texture = true
+  repeat_scroll_list_footer_texture = true
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+layout_action_executable_blocks {
+}
+
+element {
+  element_type = image
+  instance_identifier = banniere
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.0
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 36
+  y = 0
+  width = 220
+  height = 336
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_banniere
+  [loading_requirement_container_meta:rc_banniere] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/panneaux/banniere_royale.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = lueur_logo
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.2
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.2
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 26
+  y = 2
+  width = 240
+  height = 100
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_lueur_logo
+  [loading_requirement_container_meta:rc_lueur_logo] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/animations/lueur_logo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = logo
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.2
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.2
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 46
+  y = 10
+  width = 200
+  height = 82
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_logo
+  [loading_requirement_container_meta:rc_logo] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/logos/citizen_logo.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = rejoindre_pouls
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.5
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.4
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 36
+  y = 92
+  width = 220
+  height = 60
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_rejoindre_pouls
+  [loading_requirement_container_meta:rc_rejoindre_pouls] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/animations/halo_rejoindre_pulsant.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_rejoindre_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 36
+  y = 92
+  width = 220
+  height = 60
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_rejoindre_halo
+  [loading_requirement_container_meta:rc_btn_rejoindre_halo] = [groups:][instances:req_btn_rejoindre_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_rejoindre_halo_0] = btn_rejoindre
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_rejoindre.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = btn_rejoindre
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.5
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.4
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 48
+  y = 104
+  width = 196
+  height = 36
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_rejoindre
+  [loading_requirement_container_meta:rc_btn_rejoindre] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_btn_rejoindre
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/boutons/rejoindre_royaume_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/boutons/rejoindre_royaume_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/boutons/rejoindre_royaume_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Se connecter directement au royaume de Citizen
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_btn_rejoindre_0][action_type:joinserver] = mc312.boxtoplay.com:26861
+  [executable_block:bloc_btn_rejoindre][type:generic] = [executables:action_btn_rejoindre_0;]
+  widget_active_state_requirement_container_identifier = actif_btn_rejoindre
+  [loading_requirement_container_meta:actif_btn_rejoindre] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_rejoindre_clic
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 48
+  y = 104
+  width = 196
+  height = 36
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_rejoindre_clic
+  [loading_requirement_container_meta:rc_btn_rejoindre_clic] = [groups:][instances:req_btn_rejoindre_clic_0;req_btn_rejoindre_clic_1;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_rejoindre_clic_0] = btn_rejoindre
+  [loading_requirement:mouse_click][requirement_mode:if][req_id:req_btn_rejoindre_clic_1] = left
+  source = [source:local]/config/fancymenu/assets/citizen/boutons/rejoindre_royaume_clic.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_rejoindre_etincelle
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 223
+  y = 115
+  width = 14
+  height = 14
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_rejoindre_etincelle
+  [loading_requirement_container_meta:rc_btn_rejoindre_etincelle] = [groups:][instances:req_btn_rejoindre_etincelle_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_rejoindre_etincelle_0] = btn_rejoindre
+  source = [source:local]/config/fancymenu/assets/citizen/animations/etincelle_survol.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_multijoueur_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 46
+  y = 138
+  width = 200
+  height = 46
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_multijoueur_halo
+  [loading_requirement_container_meta:rc_btn_multijoueur_halo] = [groups:][instances:req_btn_multijoueur_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_multijoueur_halo_0] = btn_multijoueur
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_bouton.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = btn_multijoueur
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.65
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 58
+  y = 150
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_multijoueur
+  [loading_requirement_container_meta:rc_btn_multijoueur] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_btn_multijoueur
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/boutons/multijoueur_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/boutons/multijoueur_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/boutons/multijoueur_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Ouvrir la liste des serveurs
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_btn_multijoueur_0][action_type:opengui] = join_multiplayer_screen
+  [executable_block:bloc_btn_multijoueur][type:generic] = [executables:action_btn_multijoueur_0;]
+  widget_active_state_requirement_container_identifier = actif_btn_multijoueur
+  [loading_requirement_container_meta:actif_btn_multijoueur] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_multijoueur_clic
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 58
+  y = 150
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_multijoueur_clic
+  [loading_requirement_container_meta:rc_btn_multijoueur_clic] = [groups:][instances:req_btn_multijoueur_clic_0;req_btn_multijoueur_clic_1;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_multijoueur_clic_0] = btn_multijoueur
+  [loading_requirement:mouse_click][requirement_mode:if][req_id:req_btn_multijoueur_clic_1] = left
+  source = [source:local]/config/fancymenu/assets/citizen/boutons/multijoueur_clic.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_multijoueur_etincelle
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 215
+  y = 155
+  width = 12
+  height = 12
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_multijoueur_etincelle
+  [loading_requirement_container_meta:rc_btn_multijoueur_etincelle] = [groups:][instances:req_btn_multijoueur_etincelle_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_multijoueur_etincelle_0] = btn_multijoueur
+  source = [source:local]/config/fancymenu/assets/citizen/animations/etincelle_survol.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_options_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 46
+  y = 164
+  width = 200
+  height = 46
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_options_halo
+  [loading_requirement_container_meta:rc_btn_options_halo] = [groups:][instances:req_btn_options_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_options_halo_0] = btn_options
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_bouton.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = btn_options
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.73
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 58
+  y = 176
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_options
+  [loading_requirement_container_meta:rc_btn_options] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_btn_options
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/boutons/options_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/boutons/options_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/boutons/options_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Réglages du jeu
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_btn_options_0][action_type:opengui] = options_screen
+  [executable_block:bloc_btn_options][type:generic] = [executables:action_btn_options_0;]
+  widget_active_state_requirement_container_identifier = actif_btn_options
+  [loading_requirement_container_meta:actif_btn_options] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_options_clic
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 58
+  y = 176
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_options_clic
+  [loading_requirement_container_meta:rc_btn_options_clic] = [groups:][instances:req_btn_options_clic_0;req_btn_options_clic_1;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_options_clic_0] = btn_options
+  [loading_requirement:mouse_click][requirement_mode:if][req_id:req_btn_options_clic_1] = left
+  source = [source:local]/config/fancymenu/assets/citizen/boutons/options_clic.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_options_etincelle
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 215
+  y = 181
+  width = 12
+  height = 12
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_options_etincelle
+  [loading_requirement_container_meta:rc_btn_options_etincelle] = [groups:][instances:req_btn_options_etincelle_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_options_etincelle_0] = btn_options
+  source = [source:local]/config/fancymenu/assets/citizen/animations/etincelle_survol.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_boutique_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 46
+  y = 190
+  width = 200
+  height = 46
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_boutique_halo
+  [loading_requirement_container_meta:rc_btn_boutique_halo] = [groups:][instances:req_btn_boutique_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_boutique_halo_0] = btn_boutique
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_bouton.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = btn_boutique
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.81
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 58
+  y = 202
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_boutique
+  [loading_requirement_container_meta:rc_btn_boutique] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_btn_boutique
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/boutons/boutique_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/boutons/boutique_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/boutons/boutique_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Découvrir la boutique du royaume
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_btn_boutique_0][action_type:opengui] = citizen_boutique
+  [executable_block:bloc_btn_boutique][type:generic] = [executables:action_btn_boutique_0;]
+  widget_active_state_requirement_container_identifier = actif_btn_boutique
+  [loading_requirement_container_meta:actif_btn_boutique] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_boutique_clic
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 58
+  y = 202
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_boutique_clic
+  [loading_requirement_container_meta:rc_btn_boutique_clic] = [groups:][instances:req_btn_boutique_clic_0;req_btn_boutique_clic_1;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_boutique_clic_0] = btn_boutique
+  [loading_requirement:mouse_click][requirement_mode:if][req_id:req_btn_boutique_clic_1] = left
+  source = [source:local]/config/fancymenu/assets/citizen/boutons/boutique_clic.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_boutique_etincelle
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 215
+  y = 207
+  width = 12
+  height = 12
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_boutique_etincelle
+  [loading_requirement_container_meta:rc_btn_boutique_etincelle] = [groups:][instances:req_btn_boutique_etincelle_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_boutique_etincelle_0] = btn_boutique
+  source = [source:local]/config/fancymenu/assets/citizen/animations/etincelle_survol.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_credits_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 46
+  y = 216
+  width = 200
+  height = 46
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_credits_halo
+  [loading_requirement_container_meta:rc_btn_credits_halo] = [groups:][instances:req_btn_credits_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_credits_halo_0] = btn_credits
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_bouton.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = btn_credits
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.89
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 58
+  y = 228
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_credits
+  [loading_requirement_container_meta:rc_btn_credits] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_btn_credits
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/boutons/credits_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/boutons/credits_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/boutons/credits_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Ceux qui font vivre le royaume
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_btn_credits_0][action_type:opengui] = citizen_credits
+  [executable_block:bloc_btn_credits][type:generic] = [executables:action_btn_credits_0;]
+  widget_active_state_requirement_container_identifier = actif_btn_credits
+  [loading_requirement_container_meta:actif_btn_credits] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_credits_clic
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 58
+  y = 228
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_credits_clic
+  [loading_requirement_container_meta:rc_btn_credits_clic] = [groups:][instances:req_btn_credits_clic_0;req_btn_credits_clic_1;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_credits_clic_0] = btn_credits
+  [loading_requirement:mouse_click][requirement_mode:if][req_id:req_btn_credits_clic_1] = left
+  source = [source:local]/config/fancymenu/assets/citizen/boutons/credits_clic.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_credits_etincelle
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 215
+  y = 233
+  width = 12
+  height = 12
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_credits_etincelle
+  [loading_requirement_container_meta:rc_btn_credits_etincelle] = [groups:][instances:req_btn_credits_etincelle_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_credits_etincelle_0] = btn_credits
+  source = [source:local]/config/fancymenu/assets/citizen/animations/etincelle_survol.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_quitter_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 46
+  y = 242
+  width = 200
+  height = 46
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_quitter_halo
+  [loading_requirement_container_meta:rc_btn_quitter_halo] = [groups:][instances:req_btn_quitter_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_quitter_halo_0] = btn_quitter
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_bouton.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = btn_quitter
+  appearance_delay = first_time
+  appearance_delay_seconds = 0.97
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 58
+  y = 254
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_quitter
+  [loading_requirement_container_meta:rc_btn_quitter] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_btn_quitter
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/boutons/quitter_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/boutons/quitter_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/boutons/quitter_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Fermer le jeu
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_btn_quitter_0][action_type:quitgame] = 
+  [executable_block:bloc_btn_quitter][type:generic] = [executables:action_btn_quitter_0;]
+  widget_active_state_requirement_container_identifier = actif_btn_quitter
+  [loading_requirement_container_meta:actif_btn_quitter] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_quitter_clic
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 58
+  y = 254
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_quitter_clic
+  [loading_requirement_container_meta:rc_btn_quitter_clic] = [groups:][instances:req_btn_quitter_clic_0;req_btn_quitter_clic_1;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_quitter_clic_0] = btn_quitter
+  [loading_requirement:mouse_click][requirement_mode:if][req_id:req_btn_quitter_clic_1] = left
+  source = [source:local]/config/fancymenu/assets/citizen/boutons/quitter_clic.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_quitter_etincelle
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 215
+  y = 259
+  width = 12
+  height = 12
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_quitter_etincelle
+  [loading_requirement_container_meta:rc_btn_quitter_etincelle] = [groups:][instances:req_btn_quitter_etincelle_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_quitter_etincelle_0] = btn_quitter
+  source = [source:local]/config/fancymenu/assets/citizen/animations/etincelle_survol.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = ico_solo_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 86
+  y = 282
+  width = 36
+  height = 36
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_ico_solo_halo
+  [loading_requirement_container_meta:rc_ico_solo_halo] = [groups:][instances:req_ico_solo_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_ico_solo_halo_0] = ico_solo
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_icone.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = ico_solo
+  appearance_delay = first_time
+  appearance_delay_seconds = 1.1
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 94
+  y = 290
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_ico_solo
+  [loading_requirement_container_meta:rc_ico_solo] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_ico_solo
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/icones/solo_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/icones/solo_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/icones/solo_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Mondes solo
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_ico_solo_0][action_type:opengui] = select_world_screen
+  [executable_block:bloc_ico_solo][type:generic] = [executables:action_ico_solo_0;]
+  widget_active_state_requirement_container_identifier = actif_ico_solo
+  [loading_requirement_container_meta:actif_ico_solo] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = ico_mods_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 114
+  y = 282
+  width = 36
+  height = 36
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_ico_mods_halo
+  [loading_requirement_container_meta:rc_ico_mods_halo] = [groups:][instances:req_ico_mods_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_ico_mods_halo_0] = ico_mods
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_icone.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = ico_mods
+  appearance_delay = first_time
+  appearance_delay_seconds = 1.1
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 122
+  y = 290
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_ico_mods
+  [loading_requirement_container_meta:rc_ico_mods] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_ico_mods
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/icones/mods_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/icones/mods_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/icones/mods_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Liste des mods
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_ico_mods_0][action_type:opengui] = net.neoforged.neoforge.client.gui.ModListScreen
+  [executable_block:bloc_ico_mods][type:generic] = [executables:action_ico_mods_0;]
+  widget_active_state_requirement_container_identifier = actif_ico_mods
+  [loading_requirement_container_meta:actif_ico_mods] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = ico_langue_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 142
+  y = 282
+  width = 36
+  height = 36
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_ico_langue_halo
+  [loading_requirement_container_meta:rc_ico_langue_halo] = [groups:][instances:req_ico_langue_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_ico_langue_halo_0] = ico_langue
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_icone.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = ico_langue
+  appearance_delay = first_time
+  appearance_delay_seconds = 1.1
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 150
+  y = 290
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_ico_langue
+  [loading_requirement_container_meta:rc_ico_langue] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_ico_langue
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/icones/langue_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/icones/langue_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/icones/langue_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Langue
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_ico_langue_0][action_type:opengui] = language_select_screen
+  [executable_block:bloc_ico_langue][type:generic] = [executables:action_ico_langue_0;]
+  widget_active_state_requirement_container_identifier = actif_ico_langue
+  [loading_requirement_container_meta:actif_ico_langue] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = ico_accessibilite_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 170
+  y = 282
+  width = 36
+  height = 36
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_ico_accessibilite_halo
+  [loading_requirement_container_meta:rc_ico_accessibilite_halo] = [groups:][instances:req_ico_accessibilite_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_ico_accessibilite_halo_0] = ico_accessibilite
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_icone.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = ico_accessibilite
+  appearance_delay = first_time
+  appearance_delay_seconds = 1.1
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-left
+  x = 178
+  y = 290
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_ico_accessibilite
+  [loading_requirement_container_meta:rc_ico_accessibilite] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_ico_accessibilite
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/icones/accessibilite_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/icones/accessibilite_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/icones/accessibilite_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Accessibilité
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_ico_accessibilite_0][action_type:opengui] = accessibility_options_screen
+  [executable_block:bloc_ico_accessibilite][type:generic] = [executables:action_ico_accessibilite_0;]
+  widget_active_state_requirement_container_identifier = actif_ico_accessibilite
+  [loading_requirement_container_meta:actif_ico_accessibilite] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = ico_site_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-right
+  x = -62
+  y = 2
+  width = 36
+  height = 36
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_ico_site_halo
+  [loading_requirement_container_meta:rc_ico_site_halo] = [groups:][instances:req_ico_site_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_ico_site_halo_0] = ico_site
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_icone.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = ico_site
+  appearance_delay = first_time
+  appearance_delay_seconds = 1.2
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-right
+  x = -54
+  y = 10
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_ico_site
+  [loading_requirement_container_meta:rc_ico_site] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_ico_site
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/icones/site_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/icones/site_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/icones/site_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Site du royaume : citizenrp.fr
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_ico_site_0][action_type:openlink] = https://citizenrp.fr
+  [executable_block:bloc_ico_site][type:generic] = [executables:action_ico_site_0;]
+  widget_active_state_requirement_container_identifier = actif_ico_site
+  [loading_requirement_container_meta:actif_ico_site] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = ico_discord_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-right
+  x = -38
+  y = 2
+  width = 36
+  height = 36
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_ico_discord_halo
+  [loading_requirement_container_meta:rc_ico_discord_halo] = [groups:][instances:req_ico_discord_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_ico_discord_halo_0] = ico_discord
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_icone.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = ico_discord
+  appearance_delay = first_time
+  appearance_delay_seconds = 1.2
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-right
+  x = -30
+  y = 10
+  width = 20
+  height = 20
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_ico_discord
+  [loading_requirement_container_meta:rc_ico_discord] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_ico_discord
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/icones/discord_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/icones/discord_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/icones/discord_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Rejoindre le Discord de Citizen
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_ico_discord_0][action_type:openlink] = https://discord.gg/mZsrzUsygU
+  [executable_block:bloc_ico_discord][type:generic] = [executables:action_ico_discord_0;]
+  widget_active_state_requirement_container_identifier = actif_ico_discord
+  [loading_requirement_container_meta:actif_ico_discord] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = plaque_statut
+  appearance_delay = first_time
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-right
+  x = -214
+  y = -54
+  width = 200
+  height = 36
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_plaque_statut
+  [loading_requirement_container_meta:rc_plaque_statut] = [groups:][instances:]
+  source = [source:local]/config/fancymenu/assets/citizen/panneaux/plaque_statut.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = texte_statut_titre
+  appearance_delay = first_time
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-right
+  x = -204
+  y = -50
+  width = 184
+  height = 10
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_texte_statut_titre
+  [loading_requirement_container_meta:rc_texte_statut_titre] = [groups:][instances:]
+  source = **Royaume de Citizen**
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  markdown_look = classic
+  scale = 0.75
+  parse_markdown = true
+  markdown_style_text_color = #EEE6D3
+  markdown_style_bold_text_color = #F2D27A
+  markdown_style_text_shadow = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = texte_statut_en_ligne
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-right
+  x = -204
+  y = -41
+  width = 184
+  height = 10
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_texte_statut_en_ligne
+  [loading_requirement_container_meta:rc_texte_statut_en_ligne] = [groups:][instances:req_texte_statut_en_ligne_0;]
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if][req_id:req_texte_statut_en_ligne_0] = mc312.boxtoplay.com:26861
+  source = §a● §fServeur en ligne §7· §f{"placeholder":"serverplayercount","values":{"ip":"mc312.boxtoplay.com:26861"}} §7aventuriers
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  markdown_look = classic
+  scale = 0.7
+  parse_markdown = true
+  markdown_style_text_color = #EEE6D3
+  markdown_style_bold_text_color = #F2D27A
+  markdown_style_text_shadow = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = texte_statut_hors_ligne
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-right
+  x = -204
+  y = -41
+  width = 184
+  height = 10
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_texte_statut_hors_ligne
+  [loading_requirement_container_meta:rc_texte_statut_hors_ligne] = [groups:][instances:req_texte_statut_hors_ligne_0;]
+  [loading_requirement:fancymenu_loading_requirement_is_server_online][requirement_mode:if_not][req_id:req_texte_statut_hors_ligne_0] = mc312.boxtoplay.com:26861
+  source = §c● §fServeur injoignable pour le moment
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  markdown_look = classic
+  scale = 0.7
+  parse_markdown = true
+  markdown_style_text_color = #EEE6D3
+  markdown_style_bold_text_color = #F2D27A
+  markdown_style_text_shadow = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = texte_motd
+  appearance_delay = first_time
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-right
+  x = -204
+  y = -32
+  width = 184
+  height = 12
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_texte_motd
+  [loading_requirement_container_meta:rc_texte_motd] = [groups:][instances:]
+  source = {"placeholder":"servermotd","values":{"ip":"mc312.boxtoplay.com:26861","line":"1"}}
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  markdown_look = classic
+  scale = 0.6
+  parse_markdown = true
+  markdown_style_text_color = #C9CED8
+  markdown_style_bold_text_color = #F2D27A
+  markdown_style_text_shadow = true
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = texte_version
+  appearance_delay = first_time
+  appearance_delay_seconds = 1.2
+  disappearance_delay = no_delay
+  fade_in_v2 = first_time
+  fade_in_speed = 1.6
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = bottom-left
+  x = 4
+  y = -12
+  width = 260
+  height = 10
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_texte_version
+  [loading_requirement_container_meta:rc_texte_version] = [groups:][instances:]
+  source = §7Minecraft {"placeholder":"mcversion"} · NeoForge {"placeholder":"loaderver"}
+  source_mode = direct
+  interactable = false
+  auto_line_wrapping = true
+  remove_html_breaks = true
+  markdown_look = classic
+  scale = 0.6
+  parse_markdown = true
+  markdown_style_text_color = #9AA0AA
+  markdown_style_bold_text_color = #F2D27A
+  markdown_style_text_shadow = true
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_singleplayer_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_multiplayer_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_realms_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_options_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_quit_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_language_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_accessibility_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = titlescreen_mods_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = mc_titlescreen_playdemo_button
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_logo_widget
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_branding_widget
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_splash_widget
+  is_hidden = true
+  anchor_point = vanilla
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = minecraft_realms_notification_icons_widget
+  is_hidden = true
+  anchor_point = vanilla
+}

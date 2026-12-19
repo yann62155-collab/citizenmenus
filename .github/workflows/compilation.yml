@@ -1,0 +1,59 @@
+name: Compilation Citizen Menus
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Java 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+
+      - name: Compiler le mod
+        run: gradle build --no-daemon
+
+      - name: Contenu du .jar
+        run: |
+          unzip -l build/libs/citizenmenus-*.jar | tail -n 3
+          unzip -p build/libs/citizenmenus-*.jar citizenmenus/index.txt | wc -l
+
+      - name: Essai en jeu (installation avant FancyMenu)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q xvfb libgl1-mesa-dri libglx-mesa0 libopenal1
+          mkdir -p run/config
+          printf 'earlyWindowControl = false\n' > run/config/fml.toml
+          printf 'onboardAccessibility:false\nsoundCategory_master:0.0\n' > run/options.txt
+          export LIBGL_ALWAYS_SOFTWARE=1
+          timeout 6m xvfb-run -a -s "-screen 0 1280x720x24" gradle runClient -Pessai --no-daemon -q > client.log 2>&1 || true
+          log=run/logs/latest.log
+          grep -n "Interface Citizen\|ScreenCustomizationLayer registered: title_screen" $log | head
+          a=$(grep -n "Interface Citizen install" $log | head -1 | cut -d: -f1)
+          b=$(grep -n "\[FANCYMENU\]" $log | head -1 | cut -d: -f1)
+          echo "installation : ligne $a / premier message FancyMenu : ligne $b"
+          test -n "$a" && test -n "$b" && test "$a" -lt "$b"
+          grep -q "ScreenCustomizationLayer registered: title_screen" $log
+          test -f run/config/fancymenu/customization/citizen_01_menu_principal.txt
+
+      - name: Publier la Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: Citizen Menus - build ${{ github.run_number }}
+          files: build/libs/citizenmenus-*.jar

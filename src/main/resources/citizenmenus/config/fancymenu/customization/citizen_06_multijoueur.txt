@@ -1,0 +1,151 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = join_multiplayer_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1766150000000
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 1
+  [loading_requirement_container_meta:rc_layout_citizen_06_multijoueur] = [groups:][instances:]
+}
+
+screen_audio_settings {
+  open_audio_volume = 0.5
+  open_audio_sound_channel = master
+  close_audio_volume = 1.0
+  close_audio_sound_channel = master
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+scroll_list_customization {
+  preserve_scroll_list_header_footer_aspect_ratio = false
+  render_scroll_list_header_shadow = false
+  render_scroll_list_footer_shadow = false
+  show_scroll_list_header_footer_preview_in_editor = false
+  repeat_scroll_list_header_texture = true
+  repeat_scroll_list_footer_texture = true
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}
+
+layout_action_executable_blocks {
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_rejoindre_multi_halo
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-right
+  x = -198
+  y = -6
+  width = 200
+  height = 46
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_rejoindre_multi_halo
+  [loading_requirement_container_meta:rc_btn_rejoindre_multi_halo] = [groups:][instances:req_btn_rejoindre_multi_halo_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_rejoindre_multi_halo_0] = btn_rejoindre_multi
+  source = [source:local]/config/fancymenu/assets/citizen/effets/halo_bouton.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = btn_rejoindre_multi
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-right
+  x = -186
+  y = 6
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_rejoindre_multi
+  [loading_requirement_container_meta:rc_btn_rejoindre_multi] = [groups:][instances:]
+  button_element_executable_block_identifier = bloc_btn_rejoindre_multi
+  backgroundnormal = [source:local]/config/fancymenu/assets/citizen/boutons/rejoindre_court_normal.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/citizen/boutons/rejoindre_court_survol.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/citizen/boutons/rejoindre_court_normal.png
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  description = Rejoindre directement le royaume de Citizen
+  label_shadow = true
+  is_template = false
+  label = 
+  clicksound = [source:local]/config/fancymenu/assets/citizen/sons/clic_royal.ogg
+  hoversound = [source:local]/config/fancymenu/assets/citizen/sons/survol_cristal.ogg
+  hover_sound_volume = 0.6
+  [executable_action_instance:action_btn_rejoindre_multi_0][action_type:joinserver] = mc312.boxtoplay.com:26861
+  [executable_block:bloc_btn_rejoindre_multi][type:generic] = [executables:action_btn_rejoindre_multi_0;]
+  widget_active_state_requirement_container_identifier = actif_btn_rejoindre_multi
+  [loading_requirement_container_meta:actif_btn_rejoindre_multi] = [groups:][instances:]
+}
+
+element {
+  element_type = image
+  instance_identifier = btn_rejoindre_multi_clic
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  base_opacity = 1.0
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-right
+  x = -186
+  y = 6
+  width = 176
+  height = 22
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = false
+  enable_parallax = false
+  load_once_per_session = false
+  element_loading_requirement_container_identifier = rc_btn_rejoindre_multi_clic
+  [loading_requirement_container_meta:rc_btn_rejoindre_multi_clic] = [groups:][instances:req_btn_rejoindre_multi_clic_0;req_btn_rejoindre_multi_clic_1;]
+  [loading_requirement:fancymenu_visibility_requirement_is_element_hovered][requirement_mode:if][req_id:req_btn_rejoindre_multi_clic_0] = btn_rejoindre_multi
+  [loading_requirement:mouse_click][requirement_mode:if][req_id:req_btn_rejoindre_multi_clic_1] = left
+  source = [source:local]/config/fancymenu/assets/citizen/boutons/rejoindre_court_clic.png
+  repeat_texture = false
+  nine_slice_texture = false
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
